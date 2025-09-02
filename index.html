@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spotter.ai — Dark Gradient Navbar Demo</title>
+  <meta name="description" content="Dark gradient inline desktop navigation with dropdowns — Spotter.ai redesign demo." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth dropdown animation */
+    .dropdown {
+      transform: translateY(10px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+    .nav-item:hover .dropdown,
+    .nav-item:focus-within .dropdown {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    /* Neon hover underline */
+    .link-hover {
+      position: relative;
+    }
+    .link-hover::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, #06b6d4, #3b82f6, #a855f7);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+    .link-hover:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  </style>
+</head>
+<body class="antialiased bg-gradient-to-br from-neutral-900 via-neutral-950 to-black text-neutral-100">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-neutral-900/80 backdrop-blur-xl border-b border-neutral-800 shadow-lg">
+    <nav class="mx-auto max-w-7xl px-4 lg:px-6">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Logo -->
+        <a href="https://spotter.ai" class="flex items-center gap-2 font-semibold tracking-tight hover:opacity-90 transition">
+          <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 944.7 623.7" xml:space="preserve" height="20"><g id="dots_copy"><circle fill="#008080" cx="150" cy="472.7" r="147.4"></circle><circle fill="#F84960" cx="150" cy="150.8" r="147.4"></circle><circle fill="#BCDDDE" cx="472.3" cy="472.7" r="147.4"></circle><circle fill="#BCDDDE" cx="794.7" cy="472.7" r="147.4"></circle></g></svg>
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#06b6d4"/>
+                <stop offset="50%" stop-color="#3b82f6"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <circle cx="12" cy="12" r="10" fill="url(#g)"/>
+            <path d="M7 13l3 3 7-7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="text-lg" style="font-size: 20px;">Spotter</span>
+        </a>
+
+        <!-- Inline Nav -->
+        <ul class="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium">
+          <!-- Products -->
+          <li class="relative nav-item">
+            <button class="link-hover inline-flex items-center gap-1 px-3 py-2 rounded-lg hover:bg-neutral-800/60 transition">
+              Products
+              <svg width="14" height="14" viewBox="0 0 20 20"><path d="M5 7l5 6 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown absolute left-0 mt-2 w-64 rounded-xl border border-neutral-800 bg-neutral-900/95 backdrop-blur-xl shadow-xl p-2">
+              <a href="https://spotter.ai/sentinel" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">
+                <div class="font-semibold text-cyan-400">Sentinel</div>
+                <div class="text-xs text-neutral-400">Driver safety & compliance</div>
+              </a>
+              <a href="https://spotter.ai/lens" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">
+                <div class="font-semibold text-blue-400">Lens</div>
+                <div class="text-xs text-neutral-400">Fleet performance insights</div>
+              </a>
+              <a href="https://spotter.ai/driversapp" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">
+                <div class="font-semibold text-purple-400">Drivers App</div>
+                <div class="text-xs text-neutral-400">Mobile tools for drivers</div>
+              </a>
+            </div>
+          </li>
+
+          <!-- Resources -->
+          <li class="relative nav-item">
+            <button class="link-hover inline-flex items-center gap-1 px-3 py-2 rounded-lg hover:bg-neutral-800/60 transition">
+              Resources
+              <svg width="14" height="14" viewBox="0 0 20 20"><path d="M5 7l5 6 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown absolute left-0 mt-2 w-72 rounded-xl border border-neutral-800 bg-neutral-900/95 backdrop-blur-xl shadow-xl p-2">
+              <a href="https://spotter.ai/insights" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">
+                <div class="font-semibold text-cyan-400">Insights</div>
+                <div class="text-xs text-neutral-400">Articles & analysis</div>
+              </a>
+              <a href="https://safetyapp.spotter.ai/" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">
+                <div class="font-semibold text-blue-400">Safety App</div>
+                <div class="text-xs text-neutral-400">CDL safety assessment</div>
+              </a>
+              <div class="h-px my-1 bg-neutral-800"></div>
+              <a href="https://spotter.ai/privacy-policy" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">Privacy Policy</a>
+              <a href="https://spotter.ai/ccpa" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">CCPA Rights</a>
+            </div>
+          </li>
+
+          <!-- Company -->
+          <li class="relative nav-item">
+            <button class="link-hover inline-flex items-center gap-1 px-3 py-2 rounded-lg hover:bg-neutral-800/60 transition">
+              Company
+              <svg width="14" height="14" viewBox="0 0 20 20"><path d="M5 7l5 6 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown absolute left-0 mt-2 w-60 rounded-xl border border-neutral-800 bg-neutral-900/95 backdrop-blur-xl shadow-xl p-2">
+              <a href="https://careers.spotter.ai/" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">Careers</a>
+              <a href="https://spotter.ai/" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">About</a>
+              <a href="mailto:hello@spotter.ai" class="block rounded-lg px-3 py-2 hover:bg-neutral-800/80">Contact</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Actions -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://spotter.ai/login" class="px-4 py-2 text-sm font-medium rounded-lg hover:bg-neutral-800/60 transition">Log in</a>
+          <a href="https://spotter.ai/sentinel" class="px-4 py-2 text-sm font-semibold rounded-lg bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 text-white hover:opacity-90 transition shadow-lg">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Demo Hero -->
+  <main class="mx-auto max-w-7xl px-4 lg:px-6">
+    <section class="py-24">
+      <div class="max-w-3xl">
+        <h1 class="text-5xl font-extrabold tracking-tight leading-tight bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
+          Sleek Dark Gradient Navbar
+        </h1>
+        <p class="mt-4 text-neutral-400 text-lg">
+          Modern inline navigation with smooth dropdowns, neon hover effects, and a dark gradient UI — designed for maximum impact.
+        </p>
+        <div class="mt-8 flex gap-4">
+          <a href="https://spotter.ai/sentinel" class="px-6 py-3 rounded-lg bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 text-white font-semibold shadow-lg hover:opacity-90">Explore Sentinel</a>
+          <a href="./portfolio.html" class="px-6 py-3 rounded-lg border border-neutral-700 text-neutral-300 hover:bg-neutral-800/60 font-semibold">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-800 py-8">
+    <div class="mx-auto max-w-7xl px-4 lg:px-6 text-sm text-neutral-500 flex items-center justify-between">
+      <span>© <span id="yr"></span> Spotter.ai demo navbar redesign</span>
+      <a href="./portfolio.html" class="underline hover:text-neutral-300">Portfolio</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

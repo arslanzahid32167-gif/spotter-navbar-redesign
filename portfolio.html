@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Arslan Zahid</title>
+  <meta name="description" content="Portfolio of Arslan Zahid — WordPress Developer & Web Designer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(-45deg, #0f172a, #1e293b, #111827, #1e1b4b);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .hover-underline::after {
+      content: "";
+      display: block;
+      width: 0;
+      height: 2px;
+      background: #6366f1;
+      transition: width .3s;
+      margin-top: 2px;
+    }
+    .hover-underline:hover::after {
+      width: 100%;
+    }
+    .glass {
+      background: rgba(17, 24, 39, 0.6);
+      backdrop-filter: blur(12px);
+    }
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased text-gray-100">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-gray-900/70 backdrop-blur border-b border-gray-700">
+    <nav class="max-w-7xl mx-auto px-4 lg:px-6 flex items-center justify-between h-16">
+      <h1 class="text-xl font-bold tracking-tight">Arslan <span class="text-indigo-400">Zahid</span></h1>
+      <div class="flex gap-6">
+        <a href="#skills" class="hover-underline">Skills</a>
+        <a href="#experience" class="hover-underline">Experience</a>
+        <a href="#projects" class="hover-underline">Projects</a>
+        <a href="mailto:arslan.zahid32167@gmail.com" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-semibold text-white transition">Hire Me</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-5xl mx-auto px-4 lg:px-6 py-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">Hello, I'm <span class="text-indigo-400">Arslan Zahid</span></h2>
+    <p class="mt-4 text-lg text-gray-300">
+      <span id="typing"></span>
+    </p>
+    <div class="mt-6 flex gap-4 justify-center">
+      <a href="tel:+923104605559" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 font-medium transition">Call Me</a>
+      <a href="mailto:arslan.zahid32167@gmail.com" class="px-5 py-3 rounded-xl border border-indigo-500 hover:bg-indigo-600 hover:text-white font-medium transition">Email Me</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 lg:px-6 py-14">
+    <h3 class="text-2xl font-bold mb-6 text-indigo-400" data-animate>Technical Skills</h3>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">WordPress Development</h4>
+        <p class="text-gray-300 text-sm mt-2">Theme Dev, Website Mgmt, Customization, Plugins, Elementor</p>
+      </div>
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">E-commerce</h4>
+        <p class="text-gray-300 text-sm mt-2">WooCommerce, Payment Gateway Integration, SEO Optimization</p>
+      </div>
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">Web Design</h4>
+        <p class="text-gray-300 text-sm mt-2">Responsive Design, Speed Optimization, Security Mgmt</p>
+      </div>
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">Programming</h4>
+        <p class="text-gray-300 text-sm mt-2">HTML5, CSS3, OOP Java, C, Micro Processing Systems</p>
+      </div>
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">Professional Skills</h4>
+        <p class="text-gray-300 text-sm mt-2">Communication, Team Mgmt, Client Handling, Problem Solving</p>
+      </div>
+      <div class="glass p-5 rounded-2xl border border-gray-700 hover:-translate-y-1 hover:border-indigo-500 transition" data-animate>
+        <h4 class="font-semibold text-lg">Other Skills</h4>
+        <p class="text-gray-300 text-sm mt-2">Amazon Mgmt, Truck Dispatching, Hardware & Software</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="max-w-6xl mx-auto px-4 lg:px-6 py-14">
+    <h3 class="text-2xl font-bold mb-6 text-indigo-400" data-animate>Work Experience</h3>
+    <div class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 transition" data-animate>
+      <h4 class="text-lg font-semibold">Apex Support Services</h4>
+      <p class="text-sm text-gray-300 mt-2">Developed & managed WordPress websites, customized themes, used plugins, integrated payment gateways, and maintained performance.</p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="max-w-6xl mx-auto px-4 lg:px-6 py-14">
+    <h3 class="text-2xl font-bold mb-6 text-indigo-400" data-animate>Education</h3>
+    <div class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 transition" data-animate>
+      <h4 class="text-lg font-semibold">National College of Business Administration & Economics</h4>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 lg:px-6 py-14">
+    <h3 class="text-2xl font-bold mb-6 text-indigo-400" data-animate>Projects</h3>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <a href="https://ahdispatch.com" target="_blank" class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 hover:-translate-y-1 transition block" data-animate>
+        <h4 class="font-semibold">Ahdispatch.com</h4>
+        <p class="text-sm text-gray-300 mt-2">Dispatching Website</p>
+      </a>
+      <a href="https://zands.ae" target="_blank" class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 hover:-translate-y-1 transition block" data-animate>
+        <h4 class="font-semibold">Zands.ae</h4>
+        <p class="text-sm text-gray-300 mt-2">Real Estate Store</p>
+      </a>
+      <a href="https://mehreenmirzaclothing.com" target="_blank" class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 hover:-translate-y-1 transition block" data-animate>
+        <h4 class="font-semibold">Mehreenmirzaclothing.com</h4>
+        <p class="text-sm text-gray-300 mt-2">Fashion Brand Website</p>
+      </a>
+      <a href="https://primeproper.com" target="_blank" class="glass p-6 rounded-2xl border border-gray-700 hover:border-indigo-500 hover:-translate-y-1 transition block" data-animate>
+        <h4 class="font-semibold">Primeproper.com</h4>
+        <p class="text-sm text-gray-300 mt-2">Real Estate Website</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-700 py-8 text-center text-sm text-gray-400">
+    <p>© <span id="yr"></span> Arslan Zahid — Portfolio</p>
+  </footer>
+
+  <script>
+    // Typing effect
+    const roles = ["WordPress Developer", "Web Designer", "E-commerce Expert"];
+    let i = 0, j = 0, current = roles[0], isDeleting = false;
+    function typeEffect() {
+      document.getElementById("typing").textContent = current.substring(0, j);
+      if (!isDeleting && j < current.length) {
+        j++;
+        setTimeout(typeEffect, 120);
+      } else if (isDeleting && j > 0) {
+        j--;
+        setTimeout(typeEffect, 80);
+      } else {
+        isDeleting = !isDeleting;
+        if (!isDeleting) {
+          i = (i + 1) % roles.length;
+          current = roles[i];
+        }
+        setTimeout(typeEffect, 600);
+      }
+    }
+    typeEffect();
+
+    // Scroll animations
+    const elements = document.querySelectorAll("[data-animate]");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, {threshold: 0.2});
+    elements.forEach(el => observer.observe(el));
+
+    // Footer year
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
